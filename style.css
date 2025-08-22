@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url("bg-image.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    font-family: "Poppins", sans-serif;
+}
+
+.box {
+    background-color: black;
+    width: 100vw;
+    height: 100vh;
+    opacity: 0.46;
+    position: absolute;
+}
+
+.con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.to-do-list {
+    width: 40vw;
+    min-height: 300px;
+    max-height: 80vh;
+    background-color: rgb(113, 159, 180);
+    position: relative;
+    z-index: 100;
+    border-radius:10px;
+    padding: 20px;
+    flex-direction: column;
+    box-shadow: 5px 6px 16px rgb(0,0,0,0.6);
+}
+
+.title {
+    text-align: center;
+    color: rgb(9, 49, 74);
+    font-size: 20px;
+}
+
+.tasks {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin: 20px 0;
+    width: 100%;
+}
+
+input {
+    flex: 1;
+    background-color: rgb(205, 237, 241);
+    height: 40px;
+    border-radius: 5px;
+    padding: 5px;
+    border: none;
+    font-size: 20px;
+}
+
+input::placeholder {
+    font-size: 18px;
+}
+
+.add-task-button {
+    width: 150px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(74, 125, 180);
+    color:rgb(9, 49, 74);
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.list {
+    list-style: none;
+    flex: 1;                   
+    overflow-y: auto;          
+    scroll-behavior: smooth;
+    max-height: 55vh; 
+    padding: 0 10px;
+}
+
+.task-element {
+    background-color: aliceblue;
+    width: 100%;
+    border-radius: 5px;
+    padding: 8px 10px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.completed-task, .delete-task {
+    background-color: transparent;
+    border: none;
+    margin: 10px;
+}
+.complete , .delete{
+    width: 20px;
+}
+
+.completed {
+    text-decoration: line-through;
+}   
+
+.list::-webkit-scrollbar { width: 10px; }
+.list::-webkit-scrollbar-thumb {
+  background: rgba(9, 49, 74, 0.5);
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .to-do-list {
+    width: 90vw;
+  }
+  .add-task-button {
+    width: auto;
+    padding: 0 15px;
+  }
+}
